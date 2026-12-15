@@ -20,4 +20,4 @@ OUTPUT_DIR=/tmp/out python3 main.py && cat /tmp/out/entry.txt
 
 MIT
 
-Bounty: https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c
+[Bounty page](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c)
